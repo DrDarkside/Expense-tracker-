@@ -1,0 +1,6 @@
+{
+  "name": "घरेलू हिसाब — हिंदी एक्सपेंस ट्रैकर",
+  "description": "व्यक्तिगत और घरेलू आमदनी, खर्च, बचत और मासिक हिसाब रखने का सरल हिंदी मोबाइल ऐप।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
